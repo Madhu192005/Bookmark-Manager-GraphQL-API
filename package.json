@@ -8,7 +8,8 @@
     "gendb": "bunx prisma migrate dev --name init",
     "generate": "bunx prisma generate",
     "test": "bun test",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "sanity": "tsc --noEmit && bun test"
   },
   "devDependencies": {
     "@types/bun": "latest",
