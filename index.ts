@@ -13,6 +13,7 @@ const yoga = createYoga({
   })
 });
 
+const server = createServer(yoga);
 const PORT = Number(process.env.PORT) || 4000;
 
 server.listen(PORT, () => {

@@ -117,7 +117,7 @@ export const bookmarkService = {
       })),
       pageInfo: {
         hasNextPage,
-        endCursor: nodes.length > 0 ? nodes[nodes.length - 1].id : null
+        endCursor: nodes.length > 0 && nodes[nodes.length - 1] ? nodes[nodes.length - 1]!.id : null
       }
     };
   },
